@@ -40,4 +40,4 @@ The deterministic key and nonce in `test-vectors/aes-gcm-vector.json` are test d
 
 ## License
 
-MIT — see `LICENSE`.
+Current project-owned contract documentation, schemas and test vectors are source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), `LicenseRef-MITNC-1.0`. Section 2 excludes Anthropic, its affiliates and covered Claude-related systems and uses. This change does not revoke the MIT grants for previously distributed copies, including fixed consumer snapshots. Third-party standards, names and materials retain their respective rights.
